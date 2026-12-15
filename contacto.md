@@ -7,7 +7,7 @@
     Lugones, Siero, Principado de Asturias  
     SPAIN
 
-## Envianos un correo
+## Envíanos un correo
 
 ```
 contacto @ radioclublugones . es
@@ -17,16 +17,14 @@ contacto @ radioclublugones . es
 
 ### Horarios
 
-    Lunes y jueves no festivos de 18:30 a 21:30 horas
+    Jueves no festivos, de 18:00 a 21:00 horas (horario de invierno)
 
 ### Ubicación
 
     Hotel de asociaciones / Centro de estudios  
-    Cl. Leopoldo Alas Clarin, 1  
+    Cl. Leopoldo Alas Clarín, 1  
     33420 Lugones  
     Principado de Asturias  
     ESPAÑA
 
-![Location](assets/img/location.png)  
-
-[Large map on Google Maps](https://maps.app.goo.gl/hXNFednQeUSGp9eg8)
+[&#128205; Ver ubicaci&oacute;n en Google Maps](https://maps.app.goo.gl/hXNFednQeUSGp9eg8)

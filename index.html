@@ -14,6 +14,17 @@
 </head>
 <body>
   <div id="app"></div>
+  <dialog class="visit-album" id="visit-album" aria-label="&Aacute;lbum de fotos">
+    <div class="visit-album-toolbar">
+      <span class="visit-album-count" aria-live="polite"></span>
+      <button type="button" class="visit-album-close" aria-label="Cerrar" autofocus>&times;</button>
+    </div>
+    <div class="visit-album-view">
+      <button type="button" class="visit-album-prev" aria-label="Foto anterior">&#8592;</button>
+      <img class="visit-album-photo" alt="">
+      <button type="button" class="visit-album-next" aria-label="Foto siguiente">&#8594;</button>
+    </div>
+  </dialog>
 
   <!-- Mermaid -->
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
@@ -63,8 +74,20 @@
 
         container.innerHTML = posts.map(p => `
           <article class="post-card">
-            <a class="post-link" href="${p.path}">
-              <img class="post-cover" src="${p.cover}" alt="${p.title}">
+            ${p.video ? `
+  <iframe class="post-cover"
+    src="https://www.youtube.com/embed/${p.video}"
+    title="${p.title}"
+    style="border:0;"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+` : p.cover ? `
+  <a class="post-link" href="${p.path}">
+    <img class="post-cover" src="${p.cover}" alt="${p.title}">
+  </a>
+` : ""}
+<a class="post-link" href="${p.path}">
               <div class="post-info">
                 <span class="post-category">${p.category}</span>
                 <h3 class="post-title">${p.title}</h3>
@@ -77,6 +100,45 @@
         container.innerHTML = '<p class="post-error">No se pudieron cargar las entradas. Revisa posts.json.</p>';
       }
     }
+
+    const album = document.getElementById("visit-album");
+    const albumPhoto = album.querySelector(".visit-album-photo");
+    const albumCount = album.querySelector(".visit-album-count");
+    let albumLinks = [];
+    let albumIndex = 0;
+    let albumOpener;
+
+    function showAlbumPhoto(index) {
+      albumIndex = (index + albumLinks.length) % albumLinks.length;
+      const link = albumLinks[albumIndex];
+      albumPhoto.src = link.href;
+      albumPhoto.alt = link.querySelector("img").alt;
+      albumCount.textContent = (albumIndex + 1) + " / " + albumLinks.length;
+    }
+
+    document.addEventListener("click", event => {
+      const link = event.target.closest(".visit-gallery > a");
+      if (!link || event.defaultPrevented || event.button !== 0 ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+          typeof album.showModal !== "function") return;
+
+      event.preventDefault();
+      albumLinks = Array.from(link.parentElement.querySelectorAll(":scope > a"));
+      albumOpener = link;
+      showAlbumPhoto(albumLinks.indexOf(link));
+      album.showModal();
+    });
+
+    album.querySelector(".visit-album-prev").addEventListener("click", () => showAlbumPhoto(albumIndex - 1));
+    album.querySelector(".visit-album-next").addEventListener("click", () => showAlbumPhoto(albumIndex + 1));
+    album.querySelector(".visit-album-close").addEventListener("click", () => album.close());
+    album.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        showAlbumPhoto(albumIndex + (event.key === "ArrowLeft" ? -1 : 1));
+      }
+    });
+    album.addEventListener("close", () => albumOpener?.focus());
 
     window.$docsify = {
       name: "Radio Club Lugones",

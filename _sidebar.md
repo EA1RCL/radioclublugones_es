@@ -1,18 +1,22 @@
 * **[Inicio](/)**
 
-* **Enlaces de interes**
+* **Enlaces de interés**
   * [Activaciones](activaciones.md)
+  * [Museos](museos.md)
 
 * **El Club**
-  * [Quienes somos](el-club.md)
+  * [Quiénes somos](el-club.md)
+  * [Nuestra Historia](nuestra-historia.md)
   * [Objetivos](objetivos-del-club.md)
   * [Contacto](contacto.md)
-  * [Como asociarse](como-asociarse.md)
+  * [Cómo asociarse](como-asociarse.md)
+  * [Cursillistas](cursillistas.md)
+    * [Última promoción](ultima-promocion.md)
+  * [En los medios](en-los-medios.md)
 
 * **Noticias**
-  * [Inicio noticias](/ultimas-noticias.md)
-  * [Visita de Ivan](posts/2025-05-28-visita-ivan.md)
-  * [Fotos Radio Bunker](posts/2025-05-26-fotos-radio-bunker.md)
+  * [Inicio de noticias](/ultimas-noticias.md)
+  * [I Jornadas de Radio Amateur](posts/2026-08-29-jornadas-radio-amateur.md)
+  * [Visita de Iván](posts/2025-05-28-visita-ivan.md)
+  * [Fotos de Radio Bunker](posts/2025-05-26-fotos-radio-bunker.md)
 
-* **Recursos**
-  * [Diagrama de ejemplo](diagrama-http.md)

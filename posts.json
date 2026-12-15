@@ -1,18 +1,27 @@
 [
   {
-    "title": "Visita de Iván de Radio Bunker",
+    "title": "I Jornadas de Radio Amateur de Asturias en Lugones",
+    "date": "2026-08-29",
+    "author": "Radio Club Lugones",
+    "category": "Novedades",
+    "cover": "assets/img/jornadas-de-radio-2026/jornadas-2026-lugones.jpg",
+    "path": "#/posts/2026-08-29-jornadas-radio-amateur"
+  },
+  {
+    "title": "Visita de Iván, de Radio Bunker",
     "date": "2025-05-28",
-    "author": "EA1AUO",
+    "author": "Radio Club Lugones",
     "category": "Novedades",
     "cover": "assets/img/post1.jpg",
+    "video": "u3COvte8e_k",
     "path": "#/posts/2025-05-28-visita-ivan"
   },
   {
-    "title": "Fotos de la Visita de Iván",
+    "title": "Fotos de la visita de Iván",
     "date": "2025-05-26",
-    "author": "EA1AUO",
+    "author": "Radio Club Lugones",
     "category": "Novedades",
-    "cover": "assets/img/post2.jpg",
+    "cover": "assets/img/visita-de-ivan/00.jpg",
     "path": "#/posts/2025-05-26-fotos-radio-bunker"
   }
 ]

@@ -1,14 +1,14 @@
-# Objetivos del Club
+# Objetivos del club
 
-En esta pagina puedes detallar los objetivos del Radio Club Lugones.
+En esta página puedes detallar los objetivos del Radio Club Lugones.
 
 ## Objetivo general
 
-Promover la radioaficion, la formacion tecnica y la colaboracion entre socios.
+Promover la radioafición, la formación técnica y la colaboración entre socios.
 
-## Objetivos especificos
+## Objetivos específicos
 
 - Organizar activaciones y eventos de radio.
-- Difundir buenas practicas operativas y tecnicas.
-- Fomentar la participacion de nuevos radioaficionados.
-- Colaborar con otros radioclubes y entidades locales.
+- Difundir buenas prácticas operativas y técnicas.
+- Fomentar la participación de nuevos radioaficionados.
+- Colaborar con otros radio clubes y entidades locales.

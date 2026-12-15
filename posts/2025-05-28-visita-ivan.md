@@ -1,25 +1,11 @@
-# Visita de Iván de Radio Bunker
+# Visita de Iván, de Radio Bunker
 
-📅 28 mayo 2025 · ✍ EA1AUO · 🏷 Novedades
+📅 28 de mayo de 2025 · ✍ Radio Club Lugones · 🏷 Novedades
 
 ---
 
-Durante la visita disfrutamos de una jornada increíble en el cuarto de radio.
+Pasamos una jornada estupenda de radio con Iván, del canal Radio Bunker, en El Cuetu, donde se conservan un antiguo búnker y fortificaciones de la Guerra Civil española.
 
-## Resumen rápido
-- Grabación para el canal
-- Pruebas de equipos
-- Buen rato con el grupo
+Durante la visita montamos una antena al aire libre, probamos los equipos militares cedidos al Radio Club Lugones y grabamos parte de la jornada para su canal. Entre el montaje y las pruebas también hubo tiempo para charlar y compartir experiencias.
 
-## Diagrama de ejemplo
-
-```mermaid
-sequenceDiagram
-  participant I as Iván
-  participant R as RadioClub
-  participant E as Equipo
-  I->>R: Llega al local
-  R->>E: Montaje y pruebas
-  E-->>I: Señal OK
-  I-->>R: ¡Gracias!
-```
+Gracias, Iván, por acercarte a Lugones y compartir este día con nosotros. Podéis revivir la visita en el vídeo y en la [galería de fotos](/posts/2025-05-26-fotos-radio-bunker.md).

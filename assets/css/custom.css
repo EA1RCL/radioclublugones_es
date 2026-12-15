@@ -101,7 +101,7 @@ section.cover .cover-main {
 
 .post-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 22px;
   margin-top: 16px;
 }
@@ -130,6 +130,18 @@ section.cover .cover-main {
   height: 200px;
   object-fit: cover;
   display: block;
+}
+
+#latest-posts > .post-card {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 640px;
+  box-sizing: border-box;
+}
+
+#latest-posts .post-cover {
+  height: auto;
+  aspect-ratio: 16 / 9;
 }
 
 .post-info {
@@ -247,4 +259,217 @@ section.cover .cover-main {
   height: 72px;
   margin: 10px auto 8px;
   background: url("../img/logo.png") center/contain no-repeat;
+}
+
+.visit-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.visit-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.visit-album {
+  width: min(97vw, 1280px);
+  max-width: none;
+  box-sizing: border-box;
+  padding: clamp(8px, 2vw, 20px);
+  border: 0;
+  border-radius: 12px;
+  background: #101827;
+  color: #fff;
+}
+
+.visit-album::backdrop {
+  background: rgba(0, 0, 0, .85);
+}
+
+.visit-album-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.visit-album-view {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(4px, 1vw, 12px);
+}
+
+.visit-album-photo {
+  display: block;
+  width: 100%;
+  max-height: 82vh;
+  max-height: min(82dvh, calc(100dvh - 100px));
+  object-fit: contain;
+}
+
+.visit-album button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid #8794a7;
+  border-radius: 8px;
+  background: #26364e;
+  color: #fff;
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.visit-album button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+
+.markdown-section .club-history-hero {
+  color: #172f42;
+  padding: clamp(32px, 8vw, 100px) clamp(20px, 5vw, 46px);
+}
+
+.markdown-section .club-history-label {
+  margin: 0 0 18px;
+  color: #805509;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.markdown-section .club-history-hero h1 {
+  margin: 0;
+  color: inherit;
+  font: normal clamp(2.4rem, 7.5vw, 5.5rem)/1.02 Georgia, serif;
+  letter-spacing: -.035em;
+}
+
+.markdown-section .club-history-hero h1 span {
+  display: block;
+  color: #805509;
+}
+
+.markdown-section .club-history-intro {
+  max-width: 62ch;
+  margin: 28px 0 0;
+  color: #344b5c;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.55;
+}
+
+.markdown-section .club-history-story {
+  max-width: 46rem;
+  margin: 0 auto;
+  color: #344b5c;
+  line-height: 1.65;
+}
+
+.markdown-section .club-history-story #club-history-title {
+  margin: 0 0 28px;
+  color: #151515;
+  font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.markdown-section .club-history-lead {
+  margin: 0 0 20px;
+  color: #0e2232;
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  line-height: 1.5;
+}
+
+.markdown-section .club-history-story #servicio-comunidad,
+.markdown-section .club-history-story #primeros-contactos,
+.markdown-section .club-history-timeline h4 {
+  color: #0e2232;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.markdown-section .club-history-story #primeros-contactos,
+.markdown-section .club-history-story #servicio-comunidad {
+  margin: 0 0 22px;
+  border: 0;
+  padding: 0;
+  font-size: clamp(2rem, 5vw, 2.65rem);
+}
+
+.markdown-section .club-history-timeline {
+  margin: 50px 0 0;
+  padding: 0 0 0 30px;
+  border-left: 2px solid #f5bf49;
+  list-style: none;
+}
+
+.markdown-section .club-history-timeline li {
+  position: relative;
+  margin: 0;
+  padding: 0 0 36px;
+}
+
+.markdown-section .club-history-timeline li:last-child {
+  padding-bottom: 0;
+}
+
+.club-history-timeline li::before {
+  position: absolute;
+  top: 5px;
+  left: -42px;
+  width: 22px;
+  height: 22px;
+  box-sizing: border-box;
+  border: 4px solid white;
+  border-radius: 50%;
+  outline: 1px solid #d6402c;
+  background: #d6402c;
+  content: "";
+}
+
+.club-history-timeline time,
+.club-history-timeline .club-history-period {
+  display: block;
+  color: #b52e1d;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.markdown-section .club-history-timeline h4 {
+  margin: 4px 0 8px;
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+}
+
+.markdown-section .club-history-timeline p {
+  margin: 0;
+}
+
+.markdown-section .club-history-story #servicio-comunidad { margin-top: 40px; }
+
+.markdown-section .club-history-album-link {
+  display: inline-block;
+  text-decoration: underline;
+}
+
+.club-history-album-link::before {
+  position: absolute;
+  top: 0;
+  left: -47px;
+  width: 32px;
+  height: 32px;
+  content: "";
+}
+
+.club-history-album-link:focus-visible::before {
+  outline: 2px solid currentColor;
+  border-radius: 50%;
 }

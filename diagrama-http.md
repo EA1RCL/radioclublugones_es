@@ -1,6 +1,6 @@
 # Diagrama de secuencia HTTP
 
-Este diagrama muestra un flujo HTTP basico entre navegador, servidor web y base de datos.
+Este diagrama muestra un flujo HTTP básico entre navegador, servidor web y base de datos.
 
 ```mermaid
 sequenceDiagram
@@ -11,11 +11,11 @@ sequenceDiagram
 
   U->>S: HTTP GET /articulos
   S->>DB: SELECT articulos
-  DB-->>S: Lista de articulos (JSON)
+  DB-->>S: Lista de artículos (JSON)
   S-->>U: HTTP 200 OK + HTML/JSON
 
   U->>S: HTTP POST /articulos
   S->>DB: INSERT nuevo articulo
-  DB-->>S: Confirmacion
+  DB-->>S: Confirmación
   S-->>U: HTTP 201 Created
 ```
