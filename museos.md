@@ -4,6 +4,12 @@ Activaciones del Radio Club Lugones en el Diploma Museos de España (DMUE).
 
 ## Museo de la Romería — 27 de julio de 2019
 
+Ubicado en El Carbayu (Lugones) e inaugurado en 2007, este museo recrea en una gran maqueta la tradicional romería de Nuestra Señora del Buen Suceso de 1952. Fruto del trabajo de Manolito «El Pegu» y Roberto Nicolás, muestra las costumbres y las celebraciones populares de la Asturias de mediados del siglo XX mediante figuras, atracciones animadas y efectos de luz y sonido.
+
+📍 **Ubicación:** Calle del Buen Suceso, 31 — El Carbayu, Lugones (Siero).
+
+🗺️ [Cómo llegar](https://www.google.com/maps/search/?api=1&query=Museo+de+la+Romeria+El+Carbayu+Lugones&query_place_id=ChIJUW-GkAeMNg0RmM2KekZ-Qvw) · 🌐 [Información del museo (Ayuntamiento de Siero)](https://www.ayto-siero.es/listing/museo-de-la-romeria-manolito-el-pegu/)
+
 <a href="#/2019-07-27-museo-romeria"><img src="assets/img/museos/2019-07-27-museo-romeria/00.jpeg" alt="Portada del álbum del Museo de la Romería 2019" loading="lazy"></a>
 
 [Ver el álbum de fotos](/2019-07-27-museo-romeria.md)
@@ -17,6 +23,12 @@ Activaciones del Radio Club Lugones en el Diploma Museos de España (DMUE).
 [Ver el álbum de fotos](/museo-de-la-romeria-2022.md)
 
 ## Museo del Cuetu 2022
+
+Situado en El Cuetu, en Lugones, este conjunto histórico conserva una destacada fortificación de la Guerra Civil española, incorporada en 2019 al Inventario del Patrimonio Cultural de Asturias. Su conservación permite conocer una parte de la historia del concejo y preservar la memoria del patrimonio militar asturiano.
+
+📍 **Ubicación:** El Cuetu, Lugones (Siero). Recinto privado; conviene consultar las condiciones de visita.
+
+🗺️ [Cómo llegar](https://www.google.com/maps/search/?api=1&query=43.39659%2C-5.80509) · 🌐 [Información del Museo Histórico Militar](https://www.nosolomilitaria.es/) · [Referencia histórica (BOE)](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-10975)
 
 <a href="#/museo-del-cuetu-2022"><img src="assets/img/museos/museo-del-cuetu-2022/00.jpg" alt="Portada del álbum del Museo del Cuetu 2022" loading="lazy"></a>
 
@@ -33,6 +45,12 @@ Fiestas de Santa Isabel de 2023 · MUEO-093.
 [Ver el álbum de fotos](/santa-isabel-2023.md)
 
 ## Museo del Hórreo en Miniatura — 24 de mayo de 2026
+
+Inaugurado en 2008 por iniciativa de la Fundación Consuelo Suárez Fonseca, el Museo del Hórreo en Miniatura (MUHOMI) ocupa el interior de un hórreo de más de dos siglos de antigüedad. Reúne miniaturas artesanales de hórreos y paneras de distintas comarcas asturianas, contribuyendo a conservar y divulgar la arquitectura tradicional de nuestra tierra.
+
+📍 **Ubicación:** Ferrera, 25 — La Carrera (Siero). Visitas con cita previa.
+
+🗺️ [Cómo llegar](https://www.google.com/maps/search/?api=1&query=Fundacion+Consuelo+Suarez+Fonseca+Ferrera+Siero&query_place_id=ChIJ34H4hwZhNg0RRHsbkGDQfEY) · 🌐 [Web del museo](https://www.fundacionconsuelo.es/muhomi-es.html)
 
 <a href="#/2026-05-24-museo-del-horreo"><img src="assets/img/museos/2026-05-24-museo-del-horreo/00.jpeg" alt="Portada del álbum del Museo del Hórreo en Miniatura 2026" loading="lazy"></a>
 
