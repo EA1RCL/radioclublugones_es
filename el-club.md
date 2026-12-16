@@ -8,7 +8,7 @@ El Radio Club Lugones (EA1RCL) reúne a aficionados a la radio en Lugones. Aquí
 - [Objetivos](/objetivos-del-club.md)
 - [Contacto y lugar de reunión](/contacto.md)
 - [Cómo asociarse](/como-asociarse.md)
-- [Cursillistas](/cursillistas.md)
+- [Cursos RCL](/cursillistas.md)
 - [En los medios](/en-los-medios.md)
 
 ## Enlaces de interés

@@ -12,4 +12,4 @@ Felicitamos a nuestros compa&ntilde;eros que han obtenido su autorizaci&oacute;n
 
 EA1KAW — Tino, EB1CFJ — Antonio, EA1JXQ — Diego, EA1KBC — Tamara, EA1KBL — Jairo, EA1KBD — Pedro, EA1KAX — Alberto, EA1KAR — Jaime, EA1AUO — Miguel Ángel y EA1KBQ — Mino.
 
-[&larr; Volver a Cursillistas](/cursillistas.md)
+[&larr; Volver a Cursos RCL](/cursillistas.md)

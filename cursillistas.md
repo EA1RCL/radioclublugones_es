@@ -1,6 +1,8 @@
-# Cursillistas de EA1RCL
+# Formación en el Radio Club Lugones
 
-Estos son los nuevos compañeros que obtuvieron su indicativo luego de terminar los cursos en nuestro radio club. Si te quieres unir a ellos, ponte en contacto con nosotros.
+## Nuestros nuevos radioaficionados
+
+Estos son los compañeros que, tras realizar los cursos de formación del Radio Club Lugones, obtuvieron su indicativo de radioaficionado. Si te quieres unir a ellos, ponte en contacto con nosotros.
 
 **[Última promoción](/ultima-promocion.md)**
 

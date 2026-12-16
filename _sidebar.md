@@ -10,7 +10,7 @@
   * [Objetivos](objetivos-del-club.md)
   * [Contacto](contacto.md)
   * [Cómo asociarse](como-asociarse.md)
-  * [Cursillistas](cursillistas.md)
+  * [Cursos RCL](cursillistas.md)
     * [Última promoción](ultima-promocion.md)
   * [En los medios](en-los-medios.md)
 
