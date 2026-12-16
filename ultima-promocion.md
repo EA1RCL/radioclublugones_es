@@ -1,6 +1,6 @@
 # Última promoción
 
-## Nuevos indicativos, nuevas ilusiones
+## Nuevos indicativos, nuevas ilusiones <!-- {docsify-ignore} -->
 
 Felicitamos a nuestros compa&ntilde;eros que han obtenido su autorizaci&oacute;n de radioaficionado tras completar los cursos del Radio Club Lugones. &iexcl;Enhorabuena a todos!
 
