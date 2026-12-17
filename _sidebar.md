@@ -11,6 +11,7 @@
   * [Contacto](contacto.md)
   * [Cómo asociarse](como-asociarse.md)
   * [Cursos RCL](cursillistas.md)
+    * [Nuestros nuevos radioaficionados](cursillistas.md?id=nuestros-nuevos-radioaficionados)
     * [Última promoción](ultima-promocion.md)
   * [En los medios](en-los-medios.md)
 

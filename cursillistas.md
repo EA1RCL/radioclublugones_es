@@ -1,6 +1,6 @@
 # Formación en el Radio Club Lugones
 
-## Nuestros nuevos radioaficionados
+## Nuestros nuevos radioaficionados <!-- {docsify-ignore} -->
 
 Estos son los compañeros que, tras realizar los cursos de formación del Radio Club Lugones, obtuvieron su indicativo de radioaficionado. Si te quieres unir a ellos, ponte en contacto con nosotros.
 
