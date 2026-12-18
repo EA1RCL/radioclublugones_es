@@ -2,6 +2,14 @@
 
 Noticias, entrevistas y reportajes sobre el Radio Club Lugones en prensa, radio, televisión y medios digitales.
 
+## Maratón de radioaficionados en el Museo de la Romería
+
+**El Comercio** (29 de julio de 2019)
+
+Las ondas de los radioaficionados de Lugones llegan hasta Japón.
+
+<a href="assets/en-los-medios/el-comercio-2019-ondas-radioaficionados.pdf" target="_blank" rel="noopener">Leer el reportaje (PDF)</a>
+
 ## Fiestas de Santa Isabel
 
 **El Comercio** (2018)
