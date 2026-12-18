@@ -8,6 +8,8 @@ Noticias, entrevistas y reportajes sobre el Radio Club Lugones en prensa, radio,
 
 Las ondas de los radioaficionados de Lugones llegan hasta Japón.
 
+<a href="assets/en-los-medios/el-comercio-2019-ondas-radioaficionados.jpg"><img src="assets/en-los-medios/el-comercio-2019-ondas-radioaficionados.jpg" alt="Reportaje de El Comercio: Las ondas de los radioaficionados de Lugones llegan hasta Japón (2019)"></a>
+
 <a href="assets/en-los-medios/el-comercio-2019-ondas-radioaficionados.pdf" target="_blank" rel="noopener">Leer el reportaje (PDF)</a>
 
 ## Fiestas de Santa Isabel
