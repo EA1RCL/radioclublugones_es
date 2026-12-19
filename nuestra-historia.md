@@ -22,6 +22,7 @@
       <a class="club-history-album-link" href="#/el-carbayu-1983-1984-1986" aria-label="1984: ver &aacute;lbum hist&oacute;rico de El Carbayu"><time datetime="1984">1984</time></a>
       <h4>Radioafición abierta a la localidad</h4>
       <p>La III Semana Cultural incluye una charla-coloquio en la Casa de la Cultura para acercar la radioafición a los vecinos. Ese año se repite la maratón de El Carbayu.</p>
+      <p><a href="#/charla-coloquio-1984"><strong>Descubre la charla-coloquio de 1984: fotografías y documento histórico</strong></a></p>
     </li>
     <li>
       <a class="club-history-album-link" href="#/el-carbayu-1983-1984-1986" aria-label="1986: ver &aacute;lbum hist&oacute;rico de El Carbayu"><time datetime="1986">1986</time></a>
