@@ -1,6 +1,12 @@
 # Cómo asociarse
 
-En esta página puedes explicar los pasos para hacerse socio del Radio Club Lugones.
+## ¿Te apasiona la radio? ¡Únete a nosotros!
+
+No importa si tienes experiencia, acabas de obtener tu indicativo o simplemente sientes curiosidad por descubrir el mundo de la radioafición.
+
+En el Radio Club Lugones encontrarás compañeros con quienes aprender, compartir conocimientos, participar en activaciones y disfrutar de esta maravillosa afición.
+
+**No necesitas tener licencia de radioaficionado para acercarte a conocernos.**
 
 ## Requisitos
 
