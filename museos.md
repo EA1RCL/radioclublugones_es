@@ -16,6 +16,12 @@ Ubicado en El Carbayu (Lugones) e inaugurado en 2007, este museo recrea en una g
 
 [Ver también la maratón de El Carbayu 2019](/el-carbayu-2019.md)
 
+## Museo de la Romería 2021
+
+<a href="#/museo-de-la-romeria-2021"><img src="assets/img/museos/museo-de-la-romeria-2021/00.jpg" alt="Portada del álbum del Museo de la Romería 2021" loading="lazy"></a>
+
+[Ver el álbum de fotos](/museo-de-la-romeria-2021.md)
+
 ## Museo de la Romería 2022
 
 <a href="#/museo-de-la-romeria-2022"><img src="assets/img/museos/museo-de%20la-romeria-2022/00.jpeg" alt="Portada del álbum del Museo de la Romería 2022" loading="lazy"></a>
