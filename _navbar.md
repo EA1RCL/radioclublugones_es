@@ -2,4 +2,5 @@
 * [El Club](el-club.md)
 * [Noticias](/ultimas-noticias.md)
 * [Activaciones](activaciones.md)
+* [Enlaces](enlaces.md)
 * [Contacto](contacto.md)
