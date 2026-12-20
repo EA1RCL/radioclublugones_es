@@ -78,6 +78,14 @@
 
 [Ver el álbum de la Cabalgata de Reyes 2026](/cabalgata-2026.md)
 
+## Día Mundial del Radioaficionado — 18 de abril de 2026
+
+Activación del Museo Bunker El Cuetu (Lugones) · 88 QSO.
+
+<a href="#/dia-del-radioaficionado-2026"><img src="assets/img/dia-del-radioaficionado-2026/00.jpg" alt="Portada del álbum del Día Mundial del Radioaficionado 2026" width="650" loading="lazy"></a>
+
+[Ver el álbum de fotos](/dia-del-radioaficionado-2026.md)
+
 ## El Carbayu 2026
 
 <a href="#/el-carbayu-2026"><img src="assets/img/2026-el-carbayu/00.jpg" alt="Portada del álbum de El Carbayu 2026" loading="lazy"></a>

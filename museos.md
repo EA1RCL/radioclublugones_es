@@ -56,6 +56,14 @@ Fiestas de Santa Isabel de 2023 · MUEO-093.
 
 [Ver la activación y la foto](/museo-de-la-romeria-2025.md)
 
+## Museo Bunker El Cuetu — 18 de abril de 2026
+
+Día Mundial del Radioaficionado · MUEO-093 · 88 QSO.
+
+<a href="#/dia-del-radioaficionado-2026"><img src="assets/img/dia-del-radioaficionado-2026/00.jpg" alt="Portada del álbum del Día Mundial del Radioaficionado 2026" width="650" loading="lazy"></a>
+
+[Ver el álbum de fotos](/dia-del-radioaficionado-2026.md)
+
 ## Museo y Circuito Fernando Alonso — 22 de mayo de 2026
 
 Situado en Cayés (Llanera), el museo reúne piezas de la colección personal de Fernando Alonso relacionadas con su trayectoria en el automovilismo. El complejo cuenta también con un circuito de karting.
