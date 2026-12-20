@@ -50,6 +50,12 @@ Fiestas de Santa Isabel de 2023 · MUEO-093.
 
 [Ver el álbum de fotos](/santa-isabel-2023.md)
 
+## Museo de la Romería — 27 de julio de 2025
+
+<a href="#/museo-de-la-romeria-2025"><img src="assets/img/museos/museo-de-la-romeria-2025/00.jpg" alt="Portada del álbum del Museo de la Romería 2025" loading="lazy"></a>
+
+[Ver la activación y la foto](/museo-de-la-romeria-2025.md)
+
 ## Museo del Hórreo en Miniatura — 24 de mayo de 2026
 
 Inaugurado en 2008 por iniciativa de la Fundación Consuelo Suárez Fonseca, el Museo del Hórreo en Miniatura (MUHOMI) ocupa el interior de un hórreo de más de dos siglos de antigüedad. Reúne miniaturas artesanales de hórreos y paneras de distintas comarcas asturianas, contribuyendo a conservar y divulgar la arquitectura tradicional de nuestra tierra.
