@@ -6,3 +6,4 @@
 - <a href="https://ea1fvt.com/es_es/" target="_blank" rel="noopener noreferrer">EA1FVT</a>
 - <a href="https://www.todo-sdr.com/" target="_blank" rel="noopener noreferrer">Todo SDR</a>
 - <a href="https://eabota.es/" target="_blank" rel="noopener noreferrer">EABOTA</a>
+- <a href="https://teamcampa.jimdofree.com/" target="_blank" rel="noopener noreferrer">Radio Club La Campa</a>
