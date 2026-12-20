@@ -56,6 +56,18 @@ Fiestas de Santa Isabel de 2023 · MUEO-093.
 
 [Ver la activación y la foto](/museo-de-la-romeria-2025.md)
 
+## Museo y Circuito Fernando Alonso — 22 de mayo de 2026
+
+Situado en Cayés (Llanera), el museo reúne piezas de la colección personal de Fernando Alonso relacionadas con su trayectoria en el automovilismo. El complejo cuenta también con un circuito de karting.
+
+📍 **Ubicación:** Cayés, s/n — 33428 Llanera, Asturias.
+
+🗺️ [Cómo llegar](https://www.google.com/maps/search/?api=1&query=43.428817%2C-5.831530) · 🌐 [Web del museo](https://www.museoycircuitofernandoalonso.com/)
+
+<a href="#/museo-fernando-alonso-2026"><img src="assets/img/museos/museo-fernando-alonso-2026/00.jpg" alt="Portada del álbum de la activación del Museo y Circuito Fernando Alonso 2026" width="380" loading="lazy"></a>
+
+[Ver el álbum de fotos](/museo-fernando-alonso-2026.md)
+
 ## Museo del Hórreo en Miniatura — 24 de mayo de 2026
 
 Inaugurado en 2008 por iniciativa de la Fundación Consuelo Suárez Fonseca, el Museo del Hórreo en Miniatura (MUHOMI) ocupa el interior de un hórreo de más de dos siglos de antigüedad. Reúne miniaturas artesanales de hórreos y paneras de distintas comarcas asturianas, contribuyendo a conservar y divulgar la arquitectura tradicional de nuestra tierra.
