@@ -21,3 +21,7 @@ Las ondas de los radioaficionados de Lugones llegan hasta Japón.
 **El Tapín** (2018)
 
 <a href="assets/en-los-medios/reportaje-el-tapin-2018-santa-isabel.jpg"><img src="assets/en-los-medios/reportaje-el-tapin-2018-santa-isabel.jpg" alt="Recorte de El Tap&iacute;n sobre las fiestas de Santa Isabel"></a>
+
+## El Radio Club Lugones imparte un curso para sacarse la licencia
+
+<a href="assets/en-los-medios/reportaje-curso-licencia.jpg"><img src="assets/en-los-medios/reportaje-curso-licencia.jpg" alt="Recorte de prensa sobre el curso para obtener la licencia de radioaficionado organizado por el Radio Club Lugones"></a>
