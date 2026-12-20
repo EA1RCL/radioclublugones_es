@@ -38,9 +38,9 @@ section.cover .cover-main {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   text-align: center;
-  padding: 120px 16px 56px;
+  padding: clamp(88px, 10vh, 116px) 16px 40px;
 }
 
 .cover-main {
@@ -48,11 +48,12 @@ section.cover .cover-main {
   text-shadow: 0 5px 20px rgba(2, 6, 16, 0.8);
 }
 
-.cover-main > p:first-child {
-  margin-bottom: 20px;
+section.cover .cover-main > p:first-child {
+  margin: 0 0 8px;
 }
 
 .cover-main > p:first-child img {
+  display: block;
   width: min(420px, 78vw);
   max-height: 420px;
   object-fit: contain;
@@ -62,8 +63,13 @@ section.cover .cover-main {
 .cover-main h1 {
   font-size: clamp(2.6rem, 6vw, 5rem);
   line-height: 1.05;
-  margin: 0.2em 0 0.28em;
+  margin: 0.1em 0 0.14em;
   color: #f8fafc;
+}
+
+.cover-main h1 > a {
+  padding: 0;
+  min-width: 0;
 }
 
 .cover-main blockquote {
@@ -92,7 +98,8 @@ section.cover .cover-main {
   box-shadow: 0 12px 26px rgba(31, 111, 235, 0.32);
 }
 
-.cover-main > p:last-child {
+section.cover .cover-main > p:last-child {
+  margin: 0.5em -0.25em;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -237,11 +244,21 @@ section.cover .cover-main {
     white-space: nowrap;
   }
 
+  section.cover .cover-main {
+    padding-top: 114px;
+    padding-bottom: 32px;
+  }
+
   .cover-main a {
     display: block;
     min-width: 0;
     width: min(92vw, 360px);
     padding: 11px 14px;
+  }
+
+  .cover-main h1 > a {
+    padding: 0;
+    width: auto;
   }
 }
 
