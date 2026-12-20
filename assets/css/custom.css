@@ -473,3 +473,41 @@ section.cover .cover-main {
   outline: 2px solid currentColor;
   border-radius: 50%;
 }
+
+/* Descargas de documentos para asociarse */
+.markdown-section .membership-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0 24px;
+}
+
+.markdown-section a.membership-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: 1px solid var(--theme-color);
+  border-radius: 8px;
+  background: var(--theme-color);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+
+.markdown-section a.membership-download:hover {
+  background: #1858bd;
+  color: #fff;
+}
+
+.markdown-section a.membership-download:focus-visible {
+  outline: 3px solid #1858bd;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .markdown-section a.membership-download { width: 100%; }
+}
