@@ -48,6 +48,14 @@
 
 [Ver el &aacute;lbum de Santa Isabel 2023](/santa-isabel-2023.md)
 
+## El Carbayu 2024
+
+Activación del Museo de la Romería el 27 de julio de 2024 · EH1LSI · 273 QSO.
+
+<a href="#/el-carbayu-2024"><img src="assets/img/2024-el-carbayu/00.jpg" alt="Portada del álbum de El Carbayu 2024" width="650" loading="lazy"></a>
+
+[Ver el álbum de fotos](/el-carbayu-2024.md)
+
 ## Carrozas de Valdesoto 2024
 
 <a href="#/valdesoto-2024"><img src="assets/img/2024-valdesoto/00.jpg" alt="Portada del &aacute;lbum de las Carrozas de Valdesoto 2024" loading="lazy"></a>

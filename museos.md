@@ -50,6 +50,14 @@ Fiestas de Santa Isabel de 2023 · MUEO-093.
 
 [Ver el álbum de fotos](/santa-isabel-2023.md)
 
+## Museo de la Romería — 27 de julio de 2024
+
+El Carbayu (Lugones) · MUEO-086 · EH1LSI · 273 QSO.
+
+<a href="#/el-carbayu-2024"><img src="assets/img/2024-el-carbayu/00.jpg" alt="Portada del álbum de El Carbayu 2024" width="650" loading="lazy"></a>
+
+[Ver el álbum de fotos](/el-carbayu-2024.md)
+
 ## Museo de la Romería — 27 de julio de 2025
 
 <a href="#/museo-de-la-romeria-2025"><img src="assets/img/museos/museo-de-la-romeria-2025/00.jpg" alt="Portada del álbum del Museo de la Romería 2025" loading="lazy"></a>
