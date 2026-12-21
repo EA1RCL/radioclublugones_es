@@ -14,7 +14,7 @@ Las ondas de los radioaficionados de Lugones llegan hasta Japón.
 
 ## Dos generaciones de radioaficionados unidas
 
-**Recorte de prensa (2019)** · Texto: Mónica Rivero · Fotografía: Imanol Rimada.
+**El Comercio** (jueves, 25 de abril de 2019) · Texto: Mónica Rivero · Fotografía: Imanol Rimada.
 
 Presentación del maratón de radio de 2019, con el que se recordó el maratón celebrado en 1984, durante las fiestas de El Carbayu.
 
