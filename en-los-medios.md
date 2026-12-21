@@ -12,6 +12,14 @@ Las ondas de los radioaficionados de Lugones llegan hasta Japón.
 
 <a href="assets/en-los-medios/el-comercio-2019-ondas-radioaficionados.pdf" target="_blank" rel="noopener">Leer el reportaje (PDF)</a>
 
+## Dos generaciones de radioaficionados unidas
+
+**Recorte de prensa (2019)** · Texto: Mónica Rivero · Fotografía: Imanol Rimada.
+
+Presentación del maratón de radio de 2019, con el que se recordó el maratón celebrado en 1984, durante las fiestas de El Carbayu.
+
+<a href="assets/en-los-medios/dos-generaciones-radioaficionados-2019.webp"><img src="assets/en-los-medios/dos-generaciones-radioaficionados-2019.webp" alt="Dos generaciones de radioaficionados unidas, reportaje de 2019 sobre el maratón de El Carbayu" loading="lazy"></a>
+
 ## Fiestas de Santa Isabel
 
 **El Comercio** (2018)
