@@ -18,4 +18,10 @@ El sábado 26 de diciembre de 2026 se celebró en el Centro Socio-Cultural de Vi
   <a href="assets/img/charla-dominando-rf-2026/04.webp"><img src="assets/img/charla-dominando-rf-2026/04.webp" alt="El ponente explica la selección de ferritas" loading="lazy" decoding="async"></a>
 </div>
 
+## Agradecimiento
+
+Desde el Radio Club Lugones queremos expresar nuestro más sincero agradecimiento a **Jonathan Gonzales (EA1HET)**, ponente de esta magnífica charla, por compartir con nosotros sus conocimientos y su experiencia de una manera amena y didáctica.
+
+Gracias, Jonathan, por tu dedicación, tu generosidad y tu contribución a la formación y divulgación de nuestra querida radioafición.
+
 [&larr; Volver a Noticias](/ultimas-noticias)
